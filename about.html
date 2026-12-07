@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu - FoodGo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="dau-trang">
+        <div class="khung-chua thanh-dieu-huong">
+            <a href="index.html" class="bieu-trung">
+                <img src="images/FoodGoLogo.png" alt="FoodGo Logo" class="anh-bieu-trung">
+            </a>
+            <nav class="danh-muc-trang">
+                <a href="index.html">Trang chủ</a>
+                <a href="menu.html">Thực đơn</a>
+                <a href="promotions.html">Khuyến mãi</a>
+                <a href="about.html" class="dang-chon">Giới thiệu</a>
+            </nav>
+            <div class="khu-vuc-phai">
+                <button class="nut-bieu-tuong" title="Yêu thích">❤️<span class="huy-hieu" id="soLuongYeuThich">0</span></button>
+                <button class="nut-bieu-tuong" title="Giỏ hàng">🛒<span class="huy-hieu" id="soLuongGioHang">0</span></button>
+                <button class="nut-dang-nhap" onclick="moHopThoaiTaiKhoan()">Đăng nhập</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="phan-muc">
+        <div class="khung-chua">
+            <div class="tieu-de-muc can-giua">
+                <div>
+                    <span class="nhan-muc">CAM KẾT CHẤT LƯỢNG</span>
+                    <h2>Tại Sao Chọn FoodGo?</h2>
+                </div>
+            </div>
+            <div class="luoi-ly-do">
+                <div class="the-ly-do"><div>🚀</div><h3>Giao Hàng Siêu Tốc</h3><p>Cam kết giao tận nơi trong vòng 30 phút.</p></div>
+                <div class="the-ly-do"><div>🥗</div><h3>Thực Phẩm Sạch</h3><p>Nguyên liệu đạt chuẩn an toàn vệ sinh 100%.</p></div>
+                <div class="the-ly-do"><div>💎</div><h3>Giá Cả Hợp Lý</h3><p>Nhiều chương trình khuyến mãi hấp dẫn mỗi tuần.</p></div>
+                <div class="the-ly-do"><div>🎧</div><h3>Hỗ Trợ 24/7</h3><p>Đội ngũ CSKH luôn sẵn sàng giải đáp thắc mắc.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="chan-trang-foodgo">
+        <div class="khung-chan-trang">
+            <div class="cot-chan-trang">
+                <a href="index.html">
+                    <img src="images/FoodGoLogo.png" alt="FoodGo Logo" class="anh-bieu-trung-chan-trang">
+                </a>
+                <p class="mo-ta-chan-trang">
+                    Đặt món ngon chuẩn vị, giao nhanh nóng hổi tận nơi chỉ trong 30 phút. Đồng hành cùng mọi bữa ăn của bạn!
+                </p>
+                <div class="mang-xa-hoi-chan-trang">
+                    <a href="#" title="Facebook" aria-label="Facebook">f</a>
+                    <a href="#" title="Instagram" aria-label="Instagram">📷</a>
+                    <a href="#" title="TikTok" aria-label="TikTok">♪</a>
+                    <a href="#" title="YouTube" aria-label="YouTube">▶</a>
+                </div>
+            </div>
+
+            <div class="cot-chan-trang">
+                <h4>VỀ FOODGO</h4>
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="menu.html">Thực đơn hôm nay</a></li>
+                    <li><a href="account.html">Tài khoản & Đơn hàng</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                    <li><a href="#">Đăng ký đối tác quán</a></li>
+                </ul>
+            </div>
+
+            <div class="cot-chan-trang">
+                <h4>DỊCH VỤ KHÁCH HÀNG</h4>
+                <ul>
+                    <li><a href="#">Trung tâm trợ giúp (FAQ)</a></li>
+                    <li><a href="#">Chính sách giao hàng & Hủy đơn</a></li>
+                    <li><a href="#">Chính sách bảo mật thông tin</a></li>
+                    <li><a href="#">Điều khoản sử dụng</a></li>
+                    <li><span>Hotline: <strong>1900 6868</strong> (7:00 - 22:00)</span></li>
+                </ul>
+            </div>
+
+            <div class="cot-chan-trang">
+                <h4>ƯU ĐÃI HÔM NAY</h4>
+                <p class="goi-y-ma-giam-gia">Nhấn vào mã để sao chép nhanh:</p>
+                <div class="danh-sach-ma-chan-trang">
+                    <button type="button" class="the-ma-giam-gia" onclick="saoChepMaChanTrang('FOODGO50')">
+                        🎟️ <strong>FOODGO50</strong> - Giảm 50% đơn đầu
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="day-ban-quyen">
+            <div class="noi-dung-ban-quyen">
+                <p>© 2026 FoodGo Vietnam TeamNova. Mọi quyền được bảo lưu.</p>
+                <div class="lien-ket-ban-quyen">
+                    <a href="#">Quy chế hoạt động</a>
+                    <span>•</span>
+                    <a href="#">Bảo mật thông tin</a>
+                    <span>•</span>
+                    <a href="#">Sơ đồ trang web</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

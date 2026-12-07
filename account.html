@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài Khoản Cá Nhân - FoodGo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="dau-trang">
+        <div class="khung-chua thanh-dieu-huong">
+            <a href="index.html" class="bieu-trung">
+                <img src="images/FoodGoLogo.png" alt="FoodGo Logo" class="anh-bieu-trung">
+            </a>
+            <nav class="danh-muc-trang">
+                <a href="index.html">Trang chủ</a>
+                <a href="menu.html">Thực đơn</a>
+                <a href="promotions.html">Khuyến mãi</a>
+                <a href="about.html">Giới thiệu</a>
+            </nav>
+            <div class="khu-vuc-phai">
+                <button class="nut-bieu-tuong" title="Yêu thích">❤️<span class="huy-hieu" id="soLuongYeuThich">0</span></button>
+                <button class="nut-bieu-tuong" title="Giỏ hàng">🛒<span class="huy-hieu" id="soLuongGioHang">0</span></button>
+                <button class="nut-dang-nhap" onclick="moHopThoaiTaiKhoan()">Đăng nhập</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="phan-muc">
+        <div class="khung-chua" style="max-width: 820px;">
+            <div class="tieu-de-muc">
+                <span class="nhan-muc">THÀNH VIÊN FOODGO</span>
+                <h2>Hồ Sơ Tài Khoản Cá Nhân</h2>
+            </div>
+
+            <div class="the-tai-khoan">
+                <div class="dau-the-tai-khoan">
+                    <div class="anh-dai-dien-tai-khoan" id="anhDaiDienTaiKhoan">👤</div>
+                    <div class="thong-tin-tai-khoan-chinh">
+                        <h3 id="tenHienThiTaiKhoan">Khách hàng FoodGo</h3>
+                        <span class="huy-hieu-ma-id">Mã ID: <strong id="maHoSoTaiKhoan">FG-000000</strong></span>
+                    </div>
+                    <button type="button" class="nut-dang-xuat" onclick="xuLyDangXuat()">Đăng xuất</button>
+                </div>
+
+                <div class="luoi-thong-tin-tai-khoan">
+                    <div class="o-thong-tin">
+                        <span class="nhan-thong-tin">Họ và tên</span>
+                        <div class="gia-tri-thong-tin" id="xemHoTen">—</div>
+                    </div>
+                    <div class="o-thong-tin">
+                        <span class="nhan-thong-tin">Mã ID hồ sơ cá nhân</span>
+                        <div class="gia-tri-thong-tin" id="xemMaHoSo">—</div>
+                    </div>
+                    <div class="o-thong-tin">
+                        <span class="nhan-thong-tin">Số điện thoại</span>
+                        <div class="gia-tri-thong-tin" id="xemDienThoai">Chưa liên kết</div>
+                    </div>
+                    <div class="o-thong-tin">
+                        <span class="nhan-thong-tin">Email</span>
+                        <div class="gia-tri-thong-tin" id="xemEmail">Chưa liên kết</div>
+                    </div>
+                    <div class="o-thong-tin">
+                        <span class="nhan-thong-tin">Quốc tịch</span>
+                        <div class="gia-tri-thong-tin" id="xemQuocTich">Việt Nam</div>
+                    </div>
+                    <div class="o-thong-tin">
+                        <span class="nhan-thong-tin">Vị trí giao hàng mặc định</span>
+                        <div class="gia-tri-thong-tin" id="xemDiaChi">Chưa cập nhật</div>
+                    </div>
+                </div>
+
+                <div class="hop-thiet-lap-tai-khoan">
+                    <div class="dong-tieu-de-thiet-lap">
+                        <h4>⚙️ Thiết Lập Hồ Sơ Cá Nhân</h4>
+                        <button type="button" class="nut-bat-tat-chinh-sua" id="nutBatTatChinhSua" onclick="batTatChinhSuaHoSo()">Chỉnh sửa hồ sơ</button>
+                    </div>
+
+                    <form id="bieuMauThietLapHoSo" style="display: none;" onsubmit="luuThongTinCoBan(event)">
+                        <div class="hang-hai-cot-thiet-lap">
+                            <div class="nhom-nhap-lieu">
+                                <label>Họ và tên</label>
+                                <input type="text" id="suaHoTen" required placeholder="Nhập họ và tên...">
+                            </div>
+                            <div class="nhom-nhap-lieu">
+                                <label>Quốc tịch</label>
+                                <select id="suaQuocTich" class="o-chon-thiet-lap">
+                                    <option value="Việt Nam">Việt Nam</option>
+                                    <option value="Hàn Quốc">Hàn Quốc</option>
+                                    <option value="Nhật Bản">Nhật Bản</option>
+                                    <option value="Hoa Kỳ">Hoa Kỳ</option>
+                                    <option value="Singapore">Singapore</option>
+                                    <option value="Khác">Khác</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="nhom-nhap-lieu">
+                            <label>Vị trí giao hàng mặc định</label>
+                            <input type="text" id="suaDiaChi" placeholder="Nhập địa chỉ nhận hàng của riêng tài khoản này...">
+                        </div>
+
+                        <button type="submit" class="nut-xac-nhan-bieu-mau" style="max-width: 220px;">Lưu thông tin cơ bản</button>
+
+                        <hr style="border: none; border-top: 1px dashed var(--vien); margin: 22px 0;">
+
+                        <div class="khoi-xac-thuc">
+                            <label>Số điện thoại <span class="ghi-chu-xac-thuc">(Cần xác thực mã OTP khi thêm/đổi)</span></label>
+                            <div class="hang-nhap-xac-thuc">
+                                <input type="tel" id="suaDienThoai" placeholder="Nhập số điện thoại...">
+                                <button type="button" class="nut-gui-ma-xac-thuc" onclick="guiMaOtpNho('dienThoai')">Gửi mã xác thực</button>
+                            </div>
+                            <div class="hop-nhap-otp-nho" id="hopOtpDienThoai" style="display: none;">
+                                <input type="text" id="nhapOtpDienThoai" maxlength="6" placeholder="Nhập mã 6 số...">
+                                <button type="button" class="nut-xac-nhan-otp" onclick="xacNhanMaOtpNho('dienThoai')">Xác nhận SĐT</button>
+                                <span class="goi-y-otp" id="goiYOtpDienThoai"></span>
+                            </div>
+                        </div>
+
+                        <div class="khoi-xac-thuc">
+                            <label>Email <span class="ghi-chu-xac-thuc">(Cần xác thực mã OTP khi thêm/đổi)</span></label>
+                            <div class="hang-nhap-xac-thuc">
+                                <input type="email" id="suaEmail" placeholder="Nhập địa chỉ email...">
+                                <button type="button" class="nut-gui-ma-xac-thuc" onclick="guiMaOtpNho('email')">Gửi mã xác thực</button>
+                            </div>
+                            <div class="hop-nhap-otp-nho" id="hopOtpEmail" style="display: none;">
+                                <input type="text" id="nhapOtpEmail" maxlength="6" placeholder="Nhập mã 6 số...">
+                                <button type="button" class="nut-xac-nhan-otp" onclick="xacNhanMaOtpNho('email')">Xác nhận Email</button>
+                                <span class="goi-y-otp" id="goiYOtpEmail"></span>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="hop-lich-su-don-hang">
+                    <div class="dong-tieu-de-thiet-lap">
+                        <h4>📦 Lịch Sử Đặt Hàng</h4>
+                        <span class="ghi-chu-xac-thuc">Hủy đơn miễn phí trong <strong>2 phút</strong> kể từ lúc đặt</span>
+                    </div>
+                    <div id="danhSachLichSuDonHang"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="chan-trang-foodgo">
+        <div class="khung-chan-trang">
+            <div class="cot-chan-trang">
+                <a href="index.html">
+                    <img src="images/FoodGoLogo.png" alt="FoodGo Logo" class="anh-bieu-trung-chan-trang">
+                </a>
+                <p class="mo-ta-chan-trang">
+                    Đặt món ngon chuẩn vị, giao nhanh nóng hổi tận nơi chỉ trong 30 phút. Đồng hành cùng mọi bữa ăn của bạn!
+                </p>
+                <div class="mang-xa-hoi-chan-trang">
+                    <a href="#" title="Facebook" aria-label="Facebook">f</a>
+                    <a href="#" title="Instagram" aria-label="Instagram">📷</a>
+                    <a href="#" title="TikTok" aria-label="TikTok">♪</a>
+                    <a href="#" title="YouTube" aria-label="YouTube">▶</a>
+                </div>
+            </div>
+            <div class="cot-chan-trang">
+                <h4>VỀ FOODGO</h4>
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="menu.html">Thực đơn hôm nay</a></li>
+                    <li><a href="account.html">Tài khoản & Đơn hàng</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                    <li><a href="#">Đăng ký đối tác quán</a></li>
+                </ul>
+            </div>
+            <div class="cot-chan-trang">
+                <h4>DỊCH VỤ KHÁCH HÀNG</h4>
+                <ul>
+                    <li><a href="#">Trung tâm trợ giúp (FAQ)</a></li>
+                    <li><a href="#">Chính sách giao hàng & Hủy đơn</a></li>
+                    <li><a href="#">Chính sách bảo mật thông tin</a></li>
+                    <li><a href="#">Điều khoản sử dụng</a></li>
+                    <li><span>Hotline: <strong>1900 6868</strong> (7:00 - 22:00)</span></li>
+                </ul>
+            </div>
+            <div class="cot-chan-trang">
+                <h4>ƯU ĐÃI HÔM NAY</h4>
+                <p class="goi-y-ma-giam-gia">Nhấn vào mã để sao chép nhanh:</p>
+                <div class="danh-sach-ma-chan-trang">
+                    <button type="button" class="the-ma-giam-gia" onclick="saoChepMaChanTrang('FOODGO50')">
+                        🎟️ <strong>FOODGO50</strong> - Giảm 50% đơn đầu
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="day-ban-quyen">
+            <div class="noi-dung-ban-quyen">
+                <p>© 2026 FoodGo Vietnam TeamNova. Mọi quyền được bảo lưu.</p>
+                <div class="lien-ket-ban-quyen">
+                    <a href="#">Quy chế hoạt động</a>
+                    <span>•</span>
+                    <a href="#">Bảo mật thông tin</a>
+                    <span>•</span>
+                    <a href="#">Sơ đồ trang web</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
